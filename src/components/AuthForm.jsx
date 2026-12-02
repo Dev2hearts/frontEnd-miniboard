@@ -53,6 +53,7 @@ export default function AuthForm() {
     }
 
     if (user) {
+        console.log(user);
         alert(`이미 ${user.email}로 로그인 하셨습니다.`);
         return (
             <div>
